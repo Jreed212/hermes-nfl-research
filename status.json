@@ -1,8 +1,8 @@
 {
-  "research_at": "2026-11-29T18:52:59.595250+00:00",
-  "attempt_at": "2026-11-29T18:53:38.085406+00:00",
+  "research_at": "2026-11-29T19:53:47.317495+00:00",
+  "attempt_at": "2026-11-29T19:54:24.220088+00:00",
   "refresh_ok": true,
   "expected_interval_minutes": 60,
-  "release_id": "5a4cc3486bbc0a76bb40c8c36c07ecdf59850c2bad6cce95d7bdf791c7673183",
-  "version": "f2ee8b8475be71af987b6c7d77fa9c361f5aca99678410c5e3c34bc0c8497d67"
+  "release_id": "ecd41615c3667ceaf731ba70599ac24d3b42f82244395ccfe92749f84fa48dad",
+  "version": "5b7f895d1fe84bb372508b4cebce4c00a48444121575961d97d9ad402ade1e96"
 }
