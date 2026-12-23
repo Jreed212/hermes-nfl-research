@@ -28161,9 +28161,9 @@
 <tr><td>2026 week 14 · last_pregame</td><td>10–5–0</td><td>0</td></tr>
 <tr><td>2026 week 15 · original</td><td>10–4–1</td><td>1</td></tr>
 <tr><td>2026 week 15 · last_pregame</td><td>9–5–1</td><td>1</td></tr>
-</table><p>Original and last-pregame are alternate views of the same games, not additional predictions. Only verified final scores are graded. Pick’em accuracy is not betting profit.</p></section></main><script type="application/json" id="publication-meta">{"research_at": "2026-12-22T00:48:20.502807+00:00", "attempt_at": "2026-12-23T15:02:32.228530+00:00", "refresh_ok": false, "expected_interval_minutes": 60}</script><script>
+</table><p>Original and last-pregame are alternate views of the same games, not additional predictions. Only verified final scores are graded. Pick’em accuracy is not betting profit.</p></section></main><script type="application/json" id="publication-meta">{"research_at": "2026-12-22T00:48:20.502807+00:00", "attempt_at": "2026-12-23T16:02:51.108498+00:00", "refresh_ok": false, "expected_interval_minutes": 60}</script><script>
 const statusEl=document.getElementById('publication-status');
-const pageVersion="556e06bfda7180368042cba6a2956c605196a79f1091a398050b5cdd6caa9813";const initial=JSON.parse(document.getElementById('publication-meta').textContent);
+const pageVersion="2d4e482cbae1cc44461c1e1bdcac44cd0badb03ad0b4163bb988e76a9a8141ca";const initial=JSON.parse(document.getElementById('publication-meta').textContent);
 function show(s,offline=false){const age=(Date.now()-Date.parse(s.research_at))/3600000;statusEl.textContent=(offline?'Update check unavailable. ':s.refresh_ok?'':'Latest refresh failed; showing last successful picks. ')+(age>2?'STALE — ':'')+'Research updated '+s.research_at+'. Automatic update checks every 5 minutes. Prices are observations, not live quotes.';statusEl.style.color=offline||!s.refresh_ok||age>2?'#ffcb83':'#b8e6ce';}
 let latest=initial;let unavailable=false;show(latest);setInterval(()=>show(latest,unavailable),60000);
 async function check(){try{const r=await fetch('status.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error();const s=await r.json();if(s.release_id!==pageVersion){location.replace(location.pathname+"?release="+encodeURIComponent(s.release_id));return;}latest=s;unavailable=false;show(latest);}catch(e){unavailable=true;show(latest,true);}}
